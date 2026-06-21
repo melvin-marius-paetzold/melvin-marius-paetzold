@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Melvin! 👋
 
-<!--
-**melvin-marius-paetzold/melvin-marius-paetzold** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👨‍💻 **IT System Integration Apprentice @ University of Oldenburg**
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I am currently in my 2nd year of training as an IT System Integrator (FiSi). I am deeply passionate about Linux administration, network architecture, and diving into the world of Cybersecurity. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ My Tech Stack & Tools
+- **OS & Virtualization:** Linux (Debian, Ubuntu, Arch Linux, Fedora), Proxmox VE, Mac OS, Windows
+- **Scripting & Automation:** Bash / Shell Scripting, Cronjobs
+- **Core Interests:** Network Security, System Hardening, Cybersecurity Fundamentals
+
+### 🚀 Projects
+- 📁 **[proxmox-network-backup](https://github.com/melvin-marius-paetzold/proxmox-network-backup):** An automated Bash script designed for Proxmox VE to secure and rotate critical network configurations.
+
+---
+
+*“Security is not a product, it's a process.”* 🛡️
