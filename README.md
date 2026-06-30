@@ -13,7 +13,9 @@ Welcome to my GitHub profile! I am currently in my 2nd year of training as an IT
 
 ### 🚀 Projects
 - 📁 **[proxmox-network-backup](https://github.com/melvin-marius-paetzold/proxmox-network-backup):** An automated Bash script designed for Proxmox VE to secure and rotate critical network configurations.
+- 📁 **[proxmox-automated-hardening](https://github.com/melvin-marius-paetzold/proxmox-automated-hardening):** An automated Bash script designed for quick and reliable security hardening of fresh Linux servers (Debian/Ubuntu) within a Proxmox environment.
 
+configurations.
 ---
 
 *“Security is not a product, it's a process.”* 🛡️
